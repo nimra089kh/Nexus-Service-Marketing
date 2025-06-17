@@ -1,0 +1,23 @@
+﻿@model List<FAQ>
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ViewData["Title"] = "FAQ";
+}   
+
+@section Servicestabs {
+
+    @await Html.PartialAsync("_Servicestabs")
+
+}
+<div class="container my-5">
+    <h5 class="fancy-heading mb-4">Frequently Asked Questions (FAQ)</h5>
+    <p>Find answers to the most common questions we receive. If you can't find what you're looking for, feel free to contact us directly.</p>
+
+    @foreach (var faq in Model)
+    {
+        <div class="faq-item mb-3">
+            <h6 class="fw-bold text-decoration-underline" style="color:#004D40;">@faq.Question</h6>
+            <p>@faq.Answer</p>
+        </div>
+    }
+</div>

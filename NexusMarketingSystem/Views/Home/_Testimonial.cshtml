@@ -1,0 +1,67 @@
+﻿@model List<NexusMarketingSystem.Models.Feedback>
+
+<div class="client_sectiion">
+  
+  
+    <div class="container">
+        <div class="row">
+            <div class="col-sm-12">
+                <h2 >Trusted Feedback</h2>
+            </div>
+        </div>    
+        <div id="custom_slider" class="carousel slide" data-bs-ride="carousel">
+            @if (Model != null && Model.Count > 0)
+{
+            <ol class="carousel-indicators">
+         @for (int i = 0; i < (Model.Count + 1) / 2; i++) // Number of indicators based on the number of slides (pairs of testimonials)
+                {
+                    <li data-bs-target="#custom_slider" data-bs-slide-to="@i" class="@(i == 0 ? "active" : "")"></li>
+                }
+            </ol>
+            <div class="carousel-inner">
+                @for (int i = 0; i < Model.Count; i += 2) // Create carousel items with two testimonials per item
+                {
+                    <div class="carousel-item @(i == 0 ? "active" : "")">
+                        <div class="client_section_2">
+                            @for (int j = 0; j < 2 && i + j < Model.Count; j++) // Loop for each pair of testimonials
+                            {
+                                var testimonial = Model[i + j];
+                                <div class="@(j == 0 ? "client_main" : "client_main_2")">
+                                    @if (j == 0)
+                                    {
+                                        <div class="client_left">
+                                            <div class="client_img"><img src="@testimonial.ImagePath" class="rounded-circle" /></div>
+                                        </div>
+                                        <div class="client_right">
+                                            <h3 class="name_text">@testimonial.Name <span style="float: right;"><i class="fas fa-quote-right"></i></span></h3>
+                                            <p class="sub_text">@testimonial.Occupation</p>
+                                            <p class="para_text">"@testimonial.Comment"</p>
+                                        </div>
+                                    }
+                                    else
+                                    {
+                                        <div class="client_right_2">
+                                            <h3 class="name_text">@testimonial.Name <span style="float: left;"><i class="fas fa-quote-left"></i></span></h3>
+                                            <p class="sub_text">@testimonial.Occupation</p>
+                                            <p class="para_text">"@testimonial.Comment"</p>
+                                        </div>
+                                        <div class="client_left_2">
+                                            <div class="client_img"><img src="@testimonial.ImagePath" class="rounded-circle" /></div>
+                                        </div>
+                                    }
+                                </div>
+                            }
+                        </div>
+                    </div>
+                }
+            </div>
+            }
+            else
+            {
+                
+            }
+        </div>
+    </div>
+
+
+</div>

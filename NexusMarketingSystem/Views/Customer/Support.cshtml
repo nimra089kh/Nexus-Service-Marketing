@@ -1,0 +1,62 @@
+﻿@model List<CustomerDashboardViewModel>
+
+@{
+	ViewData["Title"] = "Support";
+	Layout = "~/Views/Shared/_CustomerLayout.cshtml";
+}
+
+<div class="bg-light p-4 rounded-lg">
+	<h4 class="text-primary mb-3"><i class="fas fa-headset mr-2"></i>Support Tickets</h4>
+
+
+	@if (!Model.Any())
+	{
+		<p class="text-muted">You have not submitted any tickets yet.</p>
+	}
+	else
+	{
+		<div class="table-responsive">
+			<table class="table table-bordered table-striped">
+				<thead class="bg-primary text-white">
+					<tr>
+						<th>Subject</th>
+						<th>Description</th>
+						<th>Created</th>
+						<th>Admin Response</th>
+						<th>Employee Response</th>
+					</tr>
+				</thead>
+				<tbody>
+					@foreach (var ticket in Model)
+					{
+						<tr>
+							<td>@ticket.Subject</td>
+							<td>@ticket.Description</td>
+							<td>@ticket.CreatedAt.ToString("dd MMM yyyy hh:mm tt")</td>
+							<td>
+								@if (!string.IsNullOrEmpty(ticket.AdminResponse))
+								{
+									@ticket.AdminResponse
+								}
+								else
+								{
+									<span class="text-warning">Pending</span>
+								}
+							</td>
+							<td>
+								@if (!string.IsNullOrEmpty(ticket.EmployeeResponse))
+								{
+									@ticket.EmployeeResponse
+								}
+								else
+								{
+									<span class="text-warning">Pending</span>
+								}
+							</td>
+						</tr>
+					}
+				</tbody>
+			</table>
+		</div>
+	}
+</div>

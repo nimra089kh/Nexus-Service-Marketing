@@ -1,0 +1,87 @@
+﻿
+@{
+    ViewData["Title"] = "Services";
+    var currentAction = ViewContext.RouteData.Values["action"]?.ToString();
+
+    var groupedTabs = new[] {
+        new {
+            Heading = "Internet Plans",
+            Tabs = new[] {
+                new { Text = "Dialup", Action = "Dialup" },
+                new { Text = "Broadband", Action = "Broadband" },
+                new { Text = "Landline", Action = "Landline" }
+            }
+        },
+        new {
+            Heading = "Coverage Info",
+            Tabs = new[] {
+                new { Text = "Coverage Area", Action = "CoverageArea" },
+                new { Text = "Network Map", Action = "NetworkMap" }
+            }
+        },
+        new {
+            Heading = "Installation",
+            Tabs = new[] {
+                new { Text = "Installation Guide", Action = "InstallationGuide" },
+                new { Text = "Book Installation", Action = "BookInstallation" }
+            }
+        },
+        new {
+            Heading = "Business Services",
+            Tabs = new[] {
+                new { Text = "Enterprise Solution", Action = "EnterpriseSolution" },
+                new { Text = "Corporate Support", Action = "CorporateSupport" }
+            }
+        },
+        new {
+            Heading = "Support Center",
+            Tabs = new[] {
+                new { Text = "FAQ", Action = "FAQ" },
+                new { Text = "Customer Feedback", Action = "CustomerFeedback" },
+                new { Text = "Submit Ticket", Action = "SubmitTicket" }
+            }
+        }
+    };
+}
+
+
+<!DOCTYPE html>    
+<html lang="en">
+<head>  
+    <title>@ViewData["Title"] - Services</title>
+    <link rel="stylesheet" href="~/css/services.css" asp-append-version="true">
+    <title>NEXUS</title>
+</head>
+<body class="loading ">        
+    <div class="services-scroll-wrapper">
+        <button class="scroll-btn left " onclick="scrollTabsLeft()">&#9664;</button>
+
+        <div class="services-scroll ms-5 me-5" id="servicesScroll">
+            @foreach (var group in groupedTabs)
+            {
+                <div class="group-column">              
+                    <div class="group-heading">@group.Heading</div>
+                    <div class="group-tabs">
+                        @foreach (var tab in group.Tabs)
+                        {
+                            <a href="@Url.Action(tab.Action, "Services")  "
+                               class="tab @(currentAction == tab.Action ? "active" : "")">
+                                @tab.Text 
+                            </a>  
+                        }
+                    </div>           
+                </div>  
+            }
+        </div>  
+
+        <button class="scroll-btn right" onclick="scrollTabsRight()">&#9654;</button>
+    </div>
+  
+    <script src="~/js/services.js" asp-append-version="true"></script>
+    <script src="~/js/index.js" asp-append-version="true"></script>
+      
+
+
+</body>
+</html>
+    

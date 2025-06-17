@@ -1,0 +1,53 @@
+﻿    @model List<NexusMarketingSystem.Models.ServiceArea>
+
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ViewData["Title"] = "Coverage Area";
+}
+
+@section Servicestabs {
+
+    @await Html.PartialAsync("_Servicestabs")
+
+}
+
+<div class="container my-5">
+    <h2 class="fancy-heading">Coverage Area </h2>
+
+    <div class="mb-4 mt-4">
+        <input type="text" id="areaSearch" class="form-control" placeholder="Enter your city name...">
+        <div id="searchResult" class="mt-2 fw-semibold"></div>
+    </div>
+
+    <div class="row g-4" id="serviceAreaCards">
+        @foreach (var area in Model)
+        {
+            <div class="col-md-4 service-area-card" data-city="@area.City.ToLowerInvariant()">
+                <div class="card shadow-sm h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">@area.City</h5>
+                        <p class="mb-2">Available Services:</p>
+                        @foreach (var service in area.Services)
+                        {
+                            string badgeClass = service.Name switch
+                            {
+                                "Internet" => "badge-primary-teal",
+                                "Installation" => "badge-secondary-darkgreen",
+                                "Business Support" => "badge-accent-orange",
+                                "Landline" => "badge-muted-gray",
+                                "Broadband" => "badge-text-charcoal",
+                                _ => "badge-muted-gray"
+                            };
+                            <span class="badge @badgeClass">@service.Name</span>
+                        }
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+
+</div>
+
+    </div>
+
+                                  

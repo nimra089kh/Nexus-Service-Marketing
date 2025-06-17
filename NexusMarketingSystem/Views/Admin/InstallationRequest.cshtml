@@ -1,0 +1,107 @@
+﻿
+
+@{
+    ViewData["Title"] = "Service Areas";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<div class="container mt-4">
+    <h2 class="mb-4">Installation Requests</h2>
+
+    <table class="table table-bordered">
+        <thead class="table-secondary">
+            <tr>
+                <th>#</th>
+                <th>Name</th>
+                <th>Plan</th>
+                <th>Contact</th>
+                <th>Address</th>
+                <th>Date/Time</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var req in Model)
+            {
+                <tr>
+                    <td>@req.Id</td>
+                    <td>@req.FullName</td>
+                    <td>@(req.InternetPlan != null ? req.InternetPlan.PlanType + " - " + req.InternetPlan.PlanName : "N/A")</td>
+                    <td>@req.ContactNumber</td>
+                    <td>@req.Address</td>
+                    <td>@req.PreferredDate.ToShortDateString() @req.PreferredTime</td>
+                    <td>
+                        <!-- Admin Status -->
+                        <span class="badge
+        @(req.AdminStatus == "Accepted" ? "bg-success" :
+          req.AdminStatus == "Rejected" ? "bg-danger" :
+          "bg-secondary")">
+                            Admin: @req.AdminStatus
+                        </span>
+
+                        @if (req.AdminStatus == "Rejected" && !string.IsNullOrEmpty(req.AdminRejectionReason))
+                        {
+                            <br />
+                            <small><strong>Admin Reason:</strong> @req.AdminRejectionReason</small>
+                        }
+
+                        <br />
+
+                        <!-- Employee Status -->
+                        <span class="badge
+        @(req.EmployeeStatus == "Accepted" ? "bg-success" :
+          req.EmployeeStatus == "Rejected" ? "bg-danger" :
+          "bg-secondary")">
+                            Employee: @req.EmployeeStatus
+                        </span>
+
+                        @if (req.EmployeeStatus == "Rejected" && !string.IsNullOrEmpty(req.EmployeeRejectionReason))
+                        {
+                            <br />
+                            <small><strong>Emp Reason:</strong> @req.EmployeeRejectionReason</small>
+                        }
+                    </td>
+                    <td>
+                        @if (req.AdminStatus?.Equals("Pending", StringComparison.OrdinalIgnoreCase) == true)
+                        {
+                            <form method="post" asp-action="AcceptRequest" asp-route-id="@req.Id" style="display:inline-block">
+                                <button type="submit" class="btn btn-success">Accept</button>
+                            </form>
+
+                            <button type="button" class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#rejectModal-@req.Id">
+                                Reject
+                            </button>
+
+                            <!-- Modal -->
+                            <div class="modal fade" id="rejectModal-@req.Id" tabindex="-1" aria-labelledby="rejectModalLabel" aria-hidden="true">
+                                <div class="modal-dialog">
+                                    <form method="post" asp-action="RejectRequest" asp-controller="Admin">
+                                        <input type="hidden" name="id" value="@req.Id" />
+                                        <div class="modal-content">
+                                            <div class="modal-header">
+                                                <h5 class="modal-title" id="rejectModalLabel">Reject Request</h5>
+                                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                            </div>
+                                            <div class="modal-body">
+                                                <textarea name="reason" class="form-control" required></textarea>
+                                            </div>
+                                            <div class="modal-footer">
+                                                <button type="submit" class="btn btn-danger">Submit</button>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        }
+                        else
+                        {
+                            <span class="text-muted">No actions</span>
+                        }
+                    </td>
+
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

@@ -1,0 +1,110 @@
+﻿@model NexusMarketingSystem.Models.ServiceAreaViewModel
+@{
+    ViewData["Title"] = "Service Areas";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<div class="container mt-4">
+    <h2 class="mb-3">Service Areas</h2>
+
+    <!-- Success message -->
+    @if (!string.IsNullOrEmpty(ViewBag.Message as string))
+    {
+        <div class="alert alert-success">@ViewBag.Message</div>
+    }
+
+    <!-- Add / Edit Service Area -->
+    <form asp-action="Save" method="post" class="row g-2 border p-3 rounded shadow-sm bg-light">
+        <input type="hidden" asp-for="CurrentArea.Id" />
+        <div class="col-md-3">
+            <input asp-for="CurrentArea.City" class="form-control" placeholder="City" required />
+        </div>
+        <div class="col-md-3">
+            <input asp-for="CurrentArea.Lat" class="form-control" placeholder="Latitude" required />
+        </div>
+        <div class="col-md-3">
+            <input asp-for="CurrentArea.Lng" class="form-control" placeholder="Longitude" required />
+        </div>
+        <div class="col-md-3 d-flex gap-2">
+            <button type="submit" class="btn btn-success w-50">@((Model.CurrentArea.Id == 0) ? "Add" : "Update")</button>
+            <a asp-action="ServiceAreas" class="btn btn-secondary w-50">Clear</a>
+        </div>
+    </form>
+
+    <!-- Tags Management -->
+    @if (Model.CurrentArea.Id != 0)
+    {
+        <hr />
+        <h5 class="mt-3">Tags for @Model.CurrentArea.City</h5>
+
+        @if (Model.CurrentArea.Services != null && Model.CurrentArea.Services.Any())
+        {
+            <div class="d-flex flex-wrap gap-2">
+                @foreach (var tag in Model.CurrentArea.Services)
+                {
+                    <form asp-action="DeleteTag" method="post" class="d-inline">
+                        <input type="hidden" name="tagId" value="@tag.Id" />
+                        <input type="hidden" name="areaId" value="@Model.CurrentArea.Id" />
+                        <span class="badge bg-info p-2">
+                            @tag.Name
+                            <button type="submit" class="btn-close btn-close-white btn-sm ms-2" aria-label="Delete"></button>
+                        </span>
+                    </form>
+                }
+            </div>
+        }
+        else
+        {
+            <p>No tags for this area yet.</p>
+        }
+
+        <!-- Add Tag -->
+        <form asp-action="AddTag" method="post" class="d-flex gap-2 mt-2">
+            <input type="hidden" name="areaId" value="@Model.CurrentArea.Id" />
+            <input type="text" name="tagName" class="form-control w-50" placeholder="New Tag Name" required />
+            <button type="submit" class="btn btn-primary">Add Tag</button>
+        </form>
+    }
+
+    <hr class="my-4" />
+
+    <!-- List of All Areas -->
+    <h4>All Service Areas</h4>
+    <table class="table table-bordered table-hover small">
+        <thead class="table-secondary">
+            <tr>
+                <th>City</th>
+                <th>Lat</th>
+                <th>Lng</th>
+                <th>Tags</th>
+                <th style="width: 140px;">Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var area in Model.AllAreas)
+            {
+                <tr>
+                    <td>@area.City</td>
+                    <td>@area.Lat</td>
+                    <td>@area.Lng</td>
+                    <td>
+                        @if (area.Services != null)
+                        {
+                            @foreach (var tag in area.Services)
+                            {
+                                <span class="badge bg-info">@tag.Name</span>
+                            }
+                        }
+                    </td>
+                    <td class="d-flex gap-1">
+                        <a asp-action="ServiceAreas" asp-route-id="@area.Id" class="btn btn-warning btn-sm">Edit</a>
+                        <form asp-action="Delete" method="post">
+                            <input type="hidden" name="id" value="@area.Id" />
+                            <button class="btn btn-danger btn-sm">Delete</button>
+                        </form>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

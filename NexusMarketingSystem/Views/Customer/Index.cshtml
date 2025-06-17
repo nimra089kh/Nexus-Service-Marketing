@@ -1,0 +1,64 @@
+﻿@{
+    ViewData["Title"] = "Customer Dashboard";
+    Layout = "~/Views/Shared/_CustomerLayout.cshtml";
+    string CapitalizeWords(string input)
+    {
+        return System.Globalization.CultureInfo.CurrentCulture.TextInfo.ToTitleCase(input.ToLower());
+    }
+}
+
+
+<div class="row">
+       
+
+    <!-- Profile Overview -->
+    <div class="col-md-6 ">
+        <h1 class="h3 font-weight-bold text-text text-center mb-3">Welcome,  @CapitalizeWords(Model.FullName) </h1>
+
+        <div class="bg-primary p-3 rounded-lg d-flex align-items-center">
+            <div>
+                <div class="h4 font-weight-bold text-background text-underline">
+                    <i class="fas fa-user nav-icon m-3"></i>Profile Overview
+                </div>
+                <div class="h6 font-weight-semibold text-background">Name : @Model.FullName</div>
+                <div class="h6 font-weight-semibold text-background">Email : @Model.Email</div>
+                <div class="h6 font-weight-semibold text-background">CustomerId : @Model.CustomerId</div>
+                <div class="h6 font-weight-semibold text-background">AccountId : @Model.AccountId</div>
+                <div class="h6 font-weight-semibold text-background">PhoneNo : @Model.PhoneNo</div>
+                <div class="h6 font-weight-semibold text-background">Address : @Model.Address</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- My Plans -->
+    <div class="col-md-6 ">
+        <div class="bg-background rounded-lg pl-5">
+            <div class="d-flex align-items-center pt-3 pb-2">
+                <i class="fas fa-wifi text-primary mr-3"></i>
+                <div class="h5 font-weight-semibold text-text">My Plans</div>
+            </div>
+          
+            <div class="d-flex justify-content-between text-text">
+                <p><strong>Plan Category:</strong> @Model.Category</p>
+            </div>
+            <div class="d-flex justify-content-between text-text">
+                <p><strong>Plan Type:</strong> @Model.PlanType</p>
+            </div>
+            <div class="d-flex justify-content-between text-text">
+                <p><strong>Plan Name:</strong> @Model.PlanName</p>
+            </div>
+            <div class="d-flex justify-content-between text-text">
+                <p><strong>Price:</strong> @Model.PlanPrice PKR/month</p>
+            </div>
+                
+        </div>
+        <div class="bg-accent p-3 rounded-lg d-flex align-items-center mt-3">
+            <i class="fas fa-question-circle text-4xl text-background mr-3"></i>
+            <div>
+                <div class="h5 font-weight-semibold text-background">Need Help?</div>
+                <a href="@Url.Action("SubmitTicket", "Services")" class="h4 font-weight-bold text-background">Visit our support portal</a>
+            </div>
+        </div>
+    </div>
+
+</div>

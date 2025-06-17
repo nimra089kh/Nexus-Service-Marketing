@@ -1,0 +1,60 @@
+﻿@model List<NexusMarketingSystem.Models.InternetPlan>
+
+<div class="body">
+    <section class="pricing-section">
+        <h2 class="fw-bold text-decoration-underline pricee">Most Popular</h2>
+        <div class="pricing-container">
+            @foreach (var plan in Model)
+            {
+                <div class="pricing-card">
+                    <h3>@plan.Category @if (!string.IsNullOrEmpty(plan.PlanName))
+                        {
+                             
+                        }</h3>
+                    <p class="price">
+                        @{
+                            var displayPrice = plan.Category == "Landline"
+                            ? (plan.Rental.HasValue ? $"Rs. {Convert.ToInt32(plan.Rental.Value)}" : "N/A")
+                            : (plan.Price.HasValue ? $"Rs. {Convert.ToInt32(plan.Price.Value)}" : "N/A");
+
+                            var validityText = System.Text.RegularExpressions.Regex.Replace(plan.Validity ?? "", @"\d+", "").Trim();
+                        }
+                        @displayPrice / @validityText
+                    </p>
+
+                    <ul>
+                        @if (plan.Category == "Dialup")
+                        {
+                            <li>28Kbps Speed</li>
+                            <li>Unlimited Bandwidth</li>
+                            <li>Basic Support</li>
+                        }
+                        else if (plan.Category == "Broadband")
+                        {
+                            <li>64Kbps Speed</li>
+                            <li>Unlimited Bandwidth</li>
+                            <li>24/7 Support</li>
+                        }
+                        else if (plan.Category == "Landline")
+                        {
+                            <li>Unlimited Local Calls</li>
+                            <li>Voicemail Services</li>
+                            <li>@plan.LocalCallCharges cents/min Local Call</li>
+                        }
+                        else if (plan.Category == "Corporate")
+                        {
+                            <li>128Kbps Speed</li>
+                            <li>High-Speed Internet</li>
+                            <li>Priority Support</li>
+                        }
+                        else
+                        {
+                            <li>Details Not Available</li>
+                        }
+                    </ul>
+                    <button class="buttons fw-bold" onclick="location.href='@Url.Action("BookInstallation", "Services", new { id = plan.Id })'"><span>Choose Plan</span></button>
+                </div>
+            }
+        </div>
+    </section>
+</div>

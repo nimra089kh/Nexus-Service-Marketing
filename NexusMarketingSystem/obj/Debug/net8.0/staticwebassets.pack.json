@@ -1,0 +1,409 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\NexusMarketingSystem.bundle.scp.css",
+      "PackagePath": "staticwebassets\\NexusMarketingSystem.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\css\\dashboard.css",
+      "PackagePath": "staticwebassets\\css\\dashboard.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\css\\index.css",
+      "PackagePath": "staticwebassets\\css\\index.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\css\\services.css",
+      "PackagePath": "staticwebassets\\css\\services.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\images\\08b3600b-047d-4438-9b20-ce808036ec75_furnish (2).png",
+      "PackagePath": "staticwebassets\\images\\08b3600b-047d-4438-9b20-ce808036ec75_furnish (2).png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\images\\117960f1-71ac-4b0c-ba8f-225eb36b5693_17427252803762ol0kw3p.png",
+      "PackagePath": "staticwebassets\\images\\117960f1-71ac-4b0c-ba8f-225eb36b5693_17427252803762ol0kw3p.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\images\\1eba965b-b730-4bd5-8ff2-bd8147026210_ds.png",
+      "PackagePath": "staticwebassets\\images\\1eba965b-b730-4bd5-8ff2-bd8147026210_ds.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\images\\5ea76e59-7198-4baa-9c8e-d0dc1a12edc5_17427252803762ol0kw3p.png",
+      "PackagePath": "staticwebassets\\images\\5ea76e59-7198-4baa-9c8e-d0dc1a12edc5_17427252803762ol0kw3p.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\images\\620c4712-cc3d-4e2a-98df-4b8b28c39c11_ChatGPT Image Apr 21, 2025, 03_03_21 PM.png",
+      "PackagePath": "staticwebassets\\images\\620c4712-cc3d-4e2a-98df-4b8b28c39c11_ChatGPT Image Apr 21, 2025, 03_03_21 PM.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\images\\7aa02abd-636d-4a05-91b5-00c206f7d726_Capture1.JPG",
+      "PackagePath": "staticwebassets\\images\\7aa02abd-636d-4a05-91b5-00c206f7d726_Capture1.JPG"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\images\\8d01dd8c-ad31-413a-b973-7d738e2c4424_furnish.png",
+      "PackagePath": "staticwebassets\\images\\8d01dd8c-ad31-413a-b973-7d738e2c4424_furnish.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\images\\8efd5bc7-61d5-484d-b2a0-9cf81eff38b1_ChatGPT Image Apr 21, 2025, 03_03_21 PM.png",
+      "PackagePath": "staticwebassets\\images\\8efd5bc7-61d5-484d-b2a0-9cf81eff38b1_ChatGPT Image Apr 21, 2025, 03_03_21 PM.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\images\\98edf1cd-8685-4666-ad2e-e9a3a60be9b8_ChatGPT Image Apr 21, 2025, 03_03_21 PM.png",
+      "PackagePath": "staticwebassets\\images\\98edf1cd-8685-4666-ad2e-e9a3a60be9b8_ChatGPT Image Apr 21, 2025, 03_03_21 PM.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\images\\9f4cec8e-1a56-4457-9389-aba0db0e38ca_17427252803762ol0kw3p.png",
+      "PackagePath": "staticwebassets\\images\\9f4cec8e-1a56-4457-9389-aba0db0e38ca_17427252803762ol0kw3p.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\images\\a66f53e8-8079-4e09-aace-26f5b7452fc7_GitHub-Mark.png",
+      "PackagePath": "staticwebassets\\images\\a66f53e8-8079-4e09-aace-26f5b7452fc7_GitHub-Mark.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\images\\a7ee1304-f96d-499e-b3fb-ad120b39c49d_furnish (2).png",
+      "PackagePath": "staticwebassets\\images\\a7ee1304-f96d-499e-b3fb-ad120b39c49d_furnish (2).png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\images\\b3facfa1-b448-4bfd-ac93-6c27a2001710_ChatGPT Image Apr 21, 2025, 03_03_21 PM.png",
+      "PackagePath": "staticwebassets\\images\\b3facfa1-b448-4bfd-ac93-6c27a2001710_ChatGPT Image Apr 21, 2025, 03_03_21 PM.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\images\\background.jpg",
+      "PackagePath": "staticwebassets\\images\\background.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\images\\be86b16e-55f7-46bb-a9c0-9db8dfbf9da1_GitHub-Mark.png",
+      "PackagePath": "staticwebassets\\images\\be86b16e-55f7-46bb-a9c0-9db8dfbf9da1_GitHub-Mark.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\images\\c0e97cf5-62e4-4055-8159-85e037606f6c_furnish.png",
+      "PackagePath": "staticwebassets\\images\\c0e97cf5-62e4-4055-8159-85e037606f6c_furnish.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\images\\c54e6b44-c925-4b83-807b-eb9b323af75e_ChatGPT Image May 10, 2025, 03_38_58 PM.png",
+      "PackagePath": "staticwebassets\\images\\c54e6b44-c925-4b83-807b-eb9b323af75e_ChatGPT Image May 10, 2025, 03_38_58 PM.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\images\\c94a4f82-562a-41fa-8e8c-a0515813a7d1_ChatGPT Image Apr 21, 2025, 03_03_21 PM.png",
+      "PackagePath": "staticwebassets\\images\\c94a4f82-562a-41fa-8e8c-a0515813a7d1_ChatGPT Image Apr 21, 2025, 03_03_21 PM.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\images\\ccbc6c55-f501-4b2a-853d-4b0864f5b9e2_ChatGPT Image Apr 21, 2025, 03_03_21 PM.png",
+      "PackagePath": "staticwebassets\\images\\ccbc6c55-f501-4b2a-853d-4b0864f5b9e2_ChatGPT Image Apr 21, 2025, 03_03_21 PM.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\images\\df16d6ac-0c9d-4bc3-a43b-bf0dae87a9ed_furnish.png",
+      "PackagePath": "staticwebassets\\images\\df16d6ac-0c9d-4bc3-a43b-bf0dae87a9ed_furnish.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\images\\image_no_bg.png",
+      "PackagePath": "staticwebassets\\images\\image_no_bg.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\images\\logo.png",
+      "PackagePath": "staticwebassets\\images\\logo.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\images\\rev1.png",
+      "PackagePath": "staticwebassets\\images\\rev1.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\images\\rev2.png",
+      "PackagePath": "staticwebassets\\images\\rev2.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\images\\rev3.png",
+      "PackagePath": "staticwebassets\\images\\rev3.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\images\\rev4.png",
+      "PackagePath": "staticwebassets\\images\\rev4.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\images\\rev5.png",
+      "PackagePath": "staticwebassets\\images\\rev5.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\images\\rev6.png",
+      "PackagePath": "staticwebassets\\images\\rev6.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\images\\rev7.png",
+      "PackagePath": "staticwebassets\\images\\rev7.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\images\\rev8.png",
+      "PackagePath": "staticwebassets\\images\\rev8.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\images\\server-not-css.svg",
+      "PackagePath": "staticwebassets\\images\\server-not-css.svg"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\js\\dashboard.js",
+      "PackagePath": "staticwebassets\\js\\dashboard.js"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\js\\index.js",
+      "PackagePath": "staticwebassets\\js\\index.js"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\js\\services.js",
+      "PackagePath": "staticwebassets\\js\\services.js"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Desktop\\nexus\\NexusMarketingSystem\\NexusMarketingSystem\\wwwroot\\video\\3141210-uhd_3840_2160_25fps.mp4",
+      "PackagePath": "staticwebassets\\video\\3141210-uhd_3840_2160_25fps.mp4"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.NexusMarketingSystem.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.NexusMarketingSystem.props",
+      "PackagePath": "build\\NexusMarketingSystem.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.NexusMarketingSystem.props",
+      "PackagePath": "buildMultiTargeting\\NexusMarketingSystem.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.NexusMarketingSystem.props",
+      "PackagePath": "buildTransitive\\NexusMarketingSystem.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

@@ -1,0 +1,54 @@
+﻿@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ViewData["Title"] = "Installation Guide";
+}
+
+@section Servicestabs {
+
+    @await Html.PartialAsync("_Servicestabs")
+
+}
+
+
+
+<div class="my-5 container">
+    <h2 class="fancy-heading mb-4">Installation Guide</h2>
+
+    <p>
+        Welcome to the installation guide! Follow these simple steps to get your service up and running smoothly.
+    </p>
+
+    <h5><i class="fas fa-check-circle"></i> 1. What You'll Need</h5>
+    <ul>
+        <li>Power socket near the installation area</li>
+        <li>Wi-Fi enabled device for setup</li>
+        <li>Access to your internet plan details</li>
+        <li>Basic installation tools (for technicians)</li>
+    </ul>
+
+    <h5><i class="fas fa-check-circle"></i> 2. The Installation Process</h5>
+    <p>
+        Our technician will visit your location to install the required hardware and ensure your internet service is active. This process typically takes 1-2 hours.
+    </p>
+    <ul>
+        <li>Step 1: Technician will set up the router and connect cables</li>
+        <li>Step 2: Test the internet connection</li>
+        <li>Step 3: Provide login details for your router</li>
+        <li>Step 4: Configure Wi-Fi and test on your devices</li>
+    </ul>
+
+    <h5><i class="fas fa-check-circle"></i> 3. Pre-Installation Checklist</h5>
+    <ul>
+        <li>Ensure someone is available at the installation location</li>
+        <li>Clear the area where the equipment will be installed</li>
+        <li>Ensure your power sockets are in working condition</li>
+    </ul>
+
+    <h5><i class="fas fa-check-circle"></i> 4. Charges</h5>
+    <p>
+        Installation is free with the purchase of any service plan. Additional charges may apply for extended services.
+    </p>
+
+    <h5><i class="fas fa-headset"></i> Need Assistance?</h5>
+    <p>For any issues, contact our support team at <a href="mailto:support@example.com">support@example.com</a> or call our helpline.</p>
+</div>

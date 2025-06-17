@@ -1,0 +1,182 @@
+
+/* admin dashboard */
+.adminbody {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f8f9fa;
+  }
+
+  .adminsidebar {
+    height: 200vh;
+    background-color: #2c3e50;
+    color: #fff;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 250px;
+    padding-top: 20px;
+    transition: transform 0.3s ease;
+  }
+
+  .adminsidebar a {
+    color: #bdc3c7;
+    text-decoration: none;
+    display: block;
+    padding: 10px 20px;
+  }
+
+  .adminsidebar a:hover {
+    background-color: #34495e;
+    color: #fff;
+  }
+
+  .adminmain-content {
+    margin-left: 250px;
+    transition: margin-left 0.3s ease;
+  }
+
+  .adminsidebar-toggle {
+    display: none;
+  }
+
+  @media (max-width: 768px) {
+    .adminsidebar {
+      position: absolute;
+      width: 200px;
+      left: -200px;
+    }
+
+    .adminmain-content {
+      margin-left: 0;
+    }
+
+    .adminsidebar-toggle {
+      display: block;
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      z-index: 999;
+      background-color: #2c3e50;
+      color: white;
+      border: none;
+      font-size: 24px;
+      padding: 10px;
+      cursor: pointer;
+    }
+  }
+
+
+/* emplyee dashboard */
+.employeebody {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f8f9fa;
+  }
+
+  .employeesidebar {
+    height: 250vh;
+    background-color: #2c3e50;
+    color: #fff;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 250px;
+    padding-top: 20px;
+    transition: transform 0.3s ease;
+  }
+
+  .employeesidebar a {
+    color: #bdc3c7;
+    text-decoration: none;
+    display: block;
+    padding: 10px 20px;
+  }
+
+  .employeesidebar a:hover {
+    background-color: #34495e;
+    color: #fff;
+  }
+
+  .employeemain-content {
+    margin-left: 250px;
+    transition: margin-left 0.3s ease;
+  }
+
+  .employeesidebar-toggle {
+    display: none;
+  }
+
+  @media (max-width: 768px) {
+    .employeesidebar {
+      position: absolute;
+      width: 200px;
+      left: -200px;
+    }
+
+    .employeemain-content {
+      margin-left: 0;
+    }
+
+    .employeesidebar-toggle {
+      display: block;
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      z-index: 999;
+      background-color: #2c3e50;
+      color: white;
+      border: none;
+      font-size: 24px;
+      padding: 10px;
+      cursor: pointer;
+    }
+  }
+
+  /* cutomer dashboard */
+  :root {
+    --primary: #00796B; /* Subtle Teal */
+    --secondary: #004D40; /* Dark Greenish Blue */
+    --background: #ECEFF1; /* Soft Gray */
+    --text: #263238; /* Charcoal */
+    --accent: #FF7043; /* Warm Orange */
+}
+.bg-primary { background-color: var(--primary) !important; }
+.bg-secondary { background-color: var(--secondary) !important; }
+.bg-background { background-color: var(--background) !important; }
+.text-primary { color: var(--primary) !important; }
+.text-secondary { color: var(--secondary) !important; }
+.text-background { color: var(--background) !important; }
+.text-text { color: var(--text) !important; }
+.text-accent { color: var(--accent) !important; }
+.bg-accent { background-color: var(--accent) !important; }
+.section {
+    display: none;
+}
+
+
+#dashboard:target {
+    display: block;
+}
+
+#myplans:target {
+    display: block;
+}
+
+#billing:target {
+    display: block;
+}
+
+#support:target {
+    display: block;
+}
+
+#setting:target {
+    display: block;
+}
+
+.wrapper:not(:has(:target)) #dashboard {
+    display: block;
+}
+.nav-active {
+    font-weight: bold;
+    color: #007bff;
+    text-decoration: underline;
+}

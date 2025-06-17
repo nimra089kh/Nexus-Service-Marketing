@@ -1,0 +1,35 @@
+﻿@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ViewData["Title"] = "Enterprise Solutions";
+}
+
+@section Servicestabs {
+
+    @await Html.PartialAsync("_Servicestabs")
+
+}
+
+<div class="container my-5">
+    <h2 class="fancy-heading">Enterprise Solutions</h2>
+
+    <p class="text-center mt-4">We provide comprehensive business solutions designed to enhance your company's productivity and performance. Explore our enterprise solutions and corporate support services to find the right fit for your business needs.</p>
+
+        <p>Our Enterprise Solutions are designed to provide businesses with the tools and services they need to scale and succeed in today's competitive landscape. Whether you're looking to implement cloud-based systems, optimize your network infrastructure, or develop secure IT solutions, we've got you covered.</p>
+
+        <ul>
+            <li><strong>Cloud Solutions:</strong> Seamless cloud migration and management services to streamline your business operations.</li>
+            <li><strong>Network Infrastructure:</strong> Custom network setups with high performance and reliability for businesses of all sizes.</li>
+            <li><strong>Cybersecurity:</strong> Protect your business from potential cyber threats with advanced security solutions.</li>
+            <li><strong>Data Management:</strong> Efficient and secure data storage, backup, and recovery services.</li>
+            <li><strong>IT Consulting:</strong> Expert advice and strategies to optimize your technology infrastructure and achieve business goals.</li>
+        </ul>
+    
+
+
+    <div class="cta text-center">
+        <h3>Get in Touch for Customized Solutions</h3>
+        <p>If you're interested in learning more about our business solutions, contact us today for a personalized consultation.</p>
+        <a href="#contact-form" class="btn buttons"><span>Contact Us</span></a>
+    </div>
+
+</div>

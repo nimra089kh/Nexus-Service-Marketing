@@ -1,0 +1,46 @@
+﻿@model List<NexusMarketingSystem.Models.InstallationRequest>
+@{
+    ViewData["Title"] = "My Plans";
+    Layout = "~/Views/Shared/_CustomerLayout.cshtml";
+}
+
+<div class="bg-light p-4 rounded-lg">
+    <h4 class="text-primary mb-3"><i class="fas fa-check-circle mr-2"></i>My Approved Plans</h4>
+
+    @if (Model != null && Model.Any())
+    {
+        <table class="table table-bordered table-striped">
+            <thead class="bg-primary text-white">
+                <tr>
+                    <th>#</th>
+                    <th>Plan Name</th>
+                    <th>Category</th>
+                    <th>Plan Type</th>
+                    <th>Price</th>
+                    <th>Address</th>
+                    <th>Scheduled Date</th>
+                    <th>Time</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var plan in Model)
+                {
+                    <tr>
+                        <td>@plan.Id</td>
+                        <td>@plan.InternetPlan?.PlanName</td>
+                        <td>@plan.InternetPlan?.Category</td>
+                        <td>@plan.InternetPlan?.PlanType</td>
+                        <td>@plan.InternetPlan?.Price PKR</td>
+                        <td>@plan.Address</td>
+                        <td>@plan.PreferredDate.ToString("dd MMM yyyy")</td>
+                        <td>@plan.PreferredTime</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+    else
+    {
+        <p class="text-muted">No approved plans found.</p>
+    }
+</div>

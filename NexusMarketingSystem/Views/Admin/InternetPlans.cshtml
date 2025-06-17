@@ -1,0 +1,71 @@
+﻿@model List<NexusMarketingSystem.Models.InternetPlan>
+@{
+    ViewData["Title"] = "Internet Plans";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<div class="container mt-4">
+    <h2 class="mb-3">Internet Plans</h2>
+
+    <!-- ADD PLAN -->
+    <form asp-action="AddInternetPlan" method="post" class="row g-2 border p-3 rounded shadow-sm bg-light">
+        <div class="col-md-2"><input name="Category" class="form-control" placeholder="Category" required /></div>
+        <div class="col-md-2"><input name="PlanType" class="form-control" placeholder="Plan Type" required /></div>
+        <div class="col-md-2"><input name="PlanName" class="form-control" placeholder="Plan Name" required /></div>
+        <div class="col-md-2"><input name="Price" class="form-control" type="number" step="0.01" placeholder="Price" required /></div>
+        <div class="col-md-2"><input name="Validity" class="form-control" placeholder="Validity" required /></div>
+        <div class="col-md-2"><input name="Rental" class="form-control" type="number" step="0.01" placeholder="Rental" /></div>
+        <div class="col-md-2 mt-2"><input name="LocalCallCharges" class="form-control" type="number" step="0.01" placeholder="Local Call Charges" /></div>
+        <div class="col-md-2 mt-2"><input name="StdCalls" class="form-control" type="number" step="0.01" placeholder="STD Calls" /></div>
+        <div class="col-md-2 mt-2"><input name="SmsToMobiles" class="form-control" type="number" step="0.01" placeholder="SMS Charges" /></div>
+        <div class="col-md-2 mt-2"><button class="btn btn-success w-100" type="submit">Add</button></div>
+    </form>
+
+    <hr class="my-4" />
+
+    <!-- LIST & EDIT -->
+    <table class="table table-bordered table-hover small">
+        <thead class="table-secondary">
+            <tr>
+                <th>Category</th>
+                <th>Plan Type</th>
+                <th>Plan Name</th>
+                <th>Price</th>
+                <th>Validity</th>
+                <th>Cost/Month</th>
+                <th>Rental</th>
+                <th>Local Calls</th>
+                <th>STD</th>
+                <th>SMS</th>
+                <th style="width: 140px;">Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var plan in Model)
+            {
+                <tr>
+                    <td><input form="form-@plan.Id" name="Category" class="form-control form-control-sm" value="@plan.Category" /></td>
+                    <td><input form="form-@plan.Id" name="PlanType" class="form-control form-control-sm" value="@plan.PlanType" /></td>
+                    <td><input form="form-@plan.Id" name="PlanName" class="form-control form-control-sm" value="@plan.PlanName" /></td>
+                    <td><input form="form-@plan.Id" name="Price" class="form-control form-control-sm" type="number" step="0.01" value="@plan.Price" /></td>
+                    <td><input form="form-@plan.Id" name="Validity" class="form-control form-control-sm" value="@plan.Validity" /></td>
+                    <td><input class="form-control form-control-sm" readonly value="@plan.CostPerMonth" /></td>
+                    <td><input form="form-@plan.Id" name="Rental" class="form-control form-control-sm" type="number" step="0.01" value="@plan.Rental" /></td>
+                    <td><input form="form-@plan.Id" name="LocalCallCharges" class="form-control form-control-sm" type="number" step="0.01" value="@plan.LocalCallCharges" /></td>
+                    <td><input form="form-@plan.Id" name="StdCalls" class="form-control form-control-sm" type="number" step="0.01" value="@plan.StdCalls" /></td>
+                    <td><input form="form-@plan.Id" name="SmsToMobiles" class="form-control form-control-sm" type="number" step="0.01" value="@plan.SmsToMobiles" /></td>
+                    <td class="d-flex gap-1">
+                        <form id="form-@plan.Id" asp-action="UpdateInternetPlan" method="post">
+                            <input type="hidden" name="Id" value="@plan.Id" />
+                            <button type="submit" class="btn btn-primary btn-sm">Update</button>
+                        </form>
+                        <form asp-action="DeleteInternetPlan" method="post">
+                            <input type="hidden" name="id" value="@plan.Id" />
+                            <button type="submit" class="btn btn-danger btn-sm">Delete</button>
+                        </form>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

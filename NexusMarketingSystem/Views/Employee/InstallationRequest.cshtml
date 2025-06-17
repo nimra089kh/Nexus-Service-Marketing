@@ -1,0 +1,86 @@
+﻿@{
+    ViewData["Title"] = "Installation Requests";
+    Layout = "~/Views/Shared/_EmployeeLayout.cshtml";
+}
+
+<div class="container mt-4">
+    <h2 class="mb-4">Installation Requests</h2>
+
+    <table class="table table-bordered">
+        <thead class="table-secondary">
+            <tr>
+                <th>#</th>
+                <th>Name</th>
+                <th>Plan</th>
+                <th>Contact</th>
+                <th>Address</th>
+                <th>Date/Time</th>
+                <th>Employee Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var req in Model)
+            {
+                <tr>
+                    <td>@req.Id</td>
+                    <td>@req.FullName</td>
+                    <td>@(req.InternetPlan != null ? req.InternetPlan.PlanType + " - " + req.InternetPlan.PlanName : "N/A")</td>
+                    <td>@req.ContactNumber</td>
+                    <td>@req.Address</td>
+                    <td>@req.PreferredDate.ToShortDateString() @req.PreferredTime</td>
+                    <td>
+                        <span class="badge
+                            @(req.EmployeeStatus == "Accepted" ? "bg-success" :
+                              req.EmployeeStatus == "Rejected" ? "bg-danger" :
+                              "bg-secondary")">
+                            @req.EmployeeStatus
+                        </span>
+                        @if (req.EmployeeStatus == "Rejected" && !string.IsNullOrEmpty(req.EmployeeRejectionReason))
+                        {
+                            <br />
+                            <small><strong>Reason:</strong> @req.EmployeeRejectionReason</small>
+                        }
+                    </td>
+                    <td>
+                        @if (req.EmployeeStatus?.Equals("Pending", StringComparison.OrdinalIgnoreCase) == true)
+                        {
+                            <form method="post" asp-action="AcceptRequest" asp-controller="Employee" asp-route-id="@req.Id" style="display:inline-block">
+                                <button type="submit" class="btn btn-success">Accept</button>
+                            </form>
+
+                            <button type="button" class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#rejectModal-@req.Id">
+                                Reject
+                            </button>
+
+                            <!-- Modal for Rejection -->
+                            <div class="modal fade" id="rejectModal-@req.Id" tabindex="-1" aria-labelledby="rejectModalLabel" aria-hidden="true">
+                                <div class="modal-dialog">
+                                    <form method="post" asp-action="RejectRequest" asp-controller="Employee">
+                                        <input type="hidden" name="id" value="@req.Id" />
+                                        <div class="modal-content">
+                                            <div class="modal-header">
+                                                <h5 class="modal-title" id="rejectModalLabel">Reject Request</h5>
+                                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                            </div>
+                                            <div class="modal-body">
+                                                <textarea name="reason" class="form-control" placeholder="Reason for rejection" required></textarea>
+                                            </div>
+                                            <div class="modal-footer">
+                                                <button type="submit" class="btn btn-danger">Submit</button>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        }
+                        else
+                        {
+                            <span class="text-muted">No actions</span>
+                        }
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

@@ -1,0 +1,70 @@
+﻿        @model List<NexusMarketingSystem.Models.InternetPlan>
+
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ViewData["Title"] = "Broadband";
+}
+
+@section Servicestabs {
+
+    @await Html.PartialAsync("_Servicestabs")
+
+}
+
+    <div class="container my-5 ">
+      
+          @if (Model != null && Model.Any())
+        {
+            var groupedPlans = Model.GroupBy(p => p.PlanType);
+            string title = Model.FirstOrDefault()?.Category.ToUpper() ?? "PLANS";
+
+
+            <h2 class="fancy-heading">@title </h2>
+
+            
+            @foreach (var group in Model.GroupBy(p => p.PlanType))
+            {
+                <div class="comparison-card">
+                <h4 class="fw-bold text-center mb-3" style="color:#FF7043">@group.Key</h4>
+                    <div class="table-responsive">
+                        <table class="table comparison-table table-bordered">
+                            <thead>
+                                <tr>
+                                    <th>Plan </th>
+                                    <th>Price</th>
+                                    <th>Validity</th>
+                                    <th></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var plan in group)
+                                {
+                                    <tr>
+                                        <td>@plan.PlanName</td>
+                                        <td>@(plan.Price.HasValue ? $"${plan.Price.Value}" : "N/A")</td>
+                                        <td>@plan.Validity</td>
+                                    <td><button class="buttons fw-bold" onclick="location.href='@Url.Action("BookInstallation", "Services")'"><span>Choose Plan</span></button></td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            }}
+        
+        <h6 class="mt-5 ms-5">⚠️ Note: A one-time Security Deposit  applies. A 12.24% Service Tax will be charged on the total bill.</h6>
+        <p>
+            <ul class="ms-5 me-5">
+                <li>
+                    Security Deposit: It is the charge that will be refunded back to the customer
+                    during the time of withdrawal or cancellation. In general it will be charged as
+                    follows for the type of the connection.
+                    <ul>
+                        <li>Dial Up Connection : 325$</li>
+                        <li>Broad Band Connection : 500$</li>
+                        <li>LandLine Connection : 250$</li>
+                    </ul>
+                </li>
+            </ul>
+        </p>
+    </div>

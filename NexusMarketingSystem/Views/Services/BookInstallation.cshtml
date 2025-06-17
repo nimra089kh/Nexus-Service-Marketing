@@ -1,0 +1,97 @@
+﻿
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ViewData["Title"] = "Book Installation";
+}
+
+@section Servicestabs {
+
+    @await Html.PartialAsync("_Servicestabs")
+
+}
+
+@if (TempData["LoginSuccess"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show text-center" role="alert">
+        @TempData["LoginSuccess"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+
+
+<div class="my-5 container">
+    <h2 class="fancy-heading mb-4">Book Installation </h2>
+    <p>
+        Ready to schedule your installation? Fill out the form below to book an appointment with our technician.
+    </p>
+    <div class="card shadow-lg rounded-4 p-4">
+        <form asp-action="BookInstallation" asp-controller="Services" method="post" id="installation-form">
+        <div class="mb-3">
+            <label for="name" class="form-label">Full Name</label>
+                <input type="text" class="form-control" id="name" name="FullName" required>
+        </div>
+        <div class="mb-3">
+            <label for="contact" class="form-label">Contact Number</label>
+                <input type="tel" class="form-control" id="contact" name="ContactNumber" required>
+        </div>
+        <div class="mb-3">
+            <label for="email" class="form-label">Email Address</label>
+                <input type="email" class="form-control" id="email" name="Email" required>
+        </div>
+        <div class="mb-3">
+            <label for="address" class="form-label">Installation Address</label>
+                <textarea class="form-control" id="address" rows="3" name="Address" required></textarea>
+        </div>
+        <div class="mb-3">
+            <label for="preferred-date" class="form-label">Preferred Installation Date</label>
+                <input type="date" class="form-control" id="preferred-date" name="PreferredDate" required>
+        </div>
+        <div class="mb-3">
+            <label for="preferred-time" class="form-label">Preferred Installation Time</label>
+                <input type="time" class="form-control" id="preferred-time" name="PreferredTime" required>
+        </div>
+        <div class="mb-3">
+            <label for="service-type" class="form-label">Select Service to Install</label>
+                <select class="form-select" id="service-type" name="SelectedPlanId" required asp-items="@(ViewData["InternetPlans"] as SelectList)">
+                    <option value="">-- Select a Service --</option>
+            </select>
+        </div>
+        <div class="mb-3">
+            <label for="notes" class="form-label">Additional Notes</label>
+                <textarea class="form-control" id="notes" rows="3" name="Notes"></textarea>
+        </div>
+        <button type="submit" class="btn buttons mb-4"><span>Book Installation</span></button>
+    </form>
+        @if (TempData["InstallSuccess"] != null)
+        {
+            <div class="alert alert-success alert-dismissible fade show text-center" role="alert">
+                @TempData["InstallSuccess"]
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            </div>
+        }
+        @if (TempData["InstallError"] != null)
+        {
+            <div class="alert alert-danger alert-dismissible fade show text-center" role="alert">
+                @TempData["InstallError"]
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            </div>
+        }
+    </div>
+    <h6 class="mt-5 fw-bold">*Confirmation</h6>
+    <p>Once your installation is scheduled, you will receive a confirmation email with all the details.</p>
+</div>
+
+@section Scripts {
+    @if (TempData["OpenLoginModal"] != null && TempData["OpenLoginModal"].ToString() == "true")
+    {
+        <script>
+            window.onload = function () {
+                var authModal = new bootstrap.Modal(document.getElementById('authModal'));
+                authModal.show();
+
+                // Optional: make sure login tab is active
+                document.getElementById('login-tab')?.click();
+            }
+        </script>
+    }
+}

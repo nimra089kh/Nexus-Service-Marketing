@@ -1,0 +1,64 @@
+﻿@{
+    ViewData["Title"] = "Helpcenter";
+}
+
+
+<!-- Help Center Page -->
+<div class="container py-5">
+    <h2 class="text-center mb-4">📞 Help Center</h2>
+    <p class="text-center">Welcome to the Nexus Service Help Center. Need assistance? You're in the right place!</p>
+
+    <!-- Search or Categories -->
+    <div class="row my-5">
+      <div class="col-md-8 mx-auto">
+        <input type="text" class="form-control" placeholder="Search support articles...">
+      </div>
+    </div>
+
+    <!-- Popular Topics -->
+    <div class="row text-center mb-5">
+      <div class="col-md-4 mb-3">
+        <h5>🔌 Internet Plans</h5>
+        <p>Learn more about packages and data limits.</p>
+      </div>
+      <div class="col-md-4 mb-3">
+        <h5>💳 Account & Billing</h5>
+        <p>Update payment methods, view invoices, check balances.</p>
+      </div>
+      <div class="col-md-4 mb-3">
+        <h5>⚙️ Installation Guide</h5>
+        <p>Step-by-step setup and troubleshooting instructions.</p>
+      </div>
+      <div class="col-md-4 mb-3">
+        <h5>📍 Service Coverage</h5>
+        <p>Find out if our service is available in your area.</p>
+      </div>
+      <div class="col-md-4 mb-3">
+        <h5>🏢 Business Services</h5>
+        <p>Explore support options for corporate clients.</p>
+      </div>
+      <div class="col-md-4 mb-3">
+        <h5>🛠️ Customer Support</h5>
+        <p>Get live help or submit a support request.</p>
+      </div>
+    </div>
+
+    <!-- FAQ Section -->
+    <h4 class="mb-3">❓ Top FAQs</h4>
+    <ul class="list-group mb-4">
+      <li class="list-group-item">How do I reset my password?</li>
+      <li class="list-group-item">Can I upgrade my internet plan anytime?</li>
+      <li class="list-group-item">How do I check my billing history?</li>
+      <li class="list-group-item">What’s the coverage area for Nexus services?</li>
+      <li class="list-group-item">How can I contact customer support?</li>
+    </ul>
+    <a  href="@Url.Action("FAQ", "Services")" class="btn buttons mb-5"><span>View All FAQs</span></a>
+
+    <!-- Contact Options -->
+    <div class="text-center">
+      <h5>💬 Need More Help?</h5>
+      <p>Contact us anytime — we’re here 24/7!</p>
+      <p>📞 <strong>0800-NEXUS</strong></p>
+        <a href="@Url.Action("SubmitTicket", "Services")" class="btn buttons m-2"><span>Submit a Ticket</span></a>
+    </div>
+  </div>

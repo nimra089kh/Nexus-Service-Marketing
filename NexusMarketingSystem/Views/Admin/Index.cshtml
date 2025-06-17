@@ -1,0 +1,191 @@
+﻿@model AdminDashboardViewModel
+@using System.Text.Json
+
+@{
+    ViewData["Title"] = "Admin Dashboard";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+
+
+
+}
+
+
+<div class="container mt-4">
+    <h2>Welcome to Admin Dashboard</h2>
+    <div class="row mt-4">
+
+    <div class="col-md-4 mb-3">
+        <div class="card shadow p-3">
+            <h4>Installation Status </h4>
+            <canvas id="installationChart" height="100"></canvas>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-3">
+        <div class="card shadow p-3">
+            <h4>Support Ticket Status</h4>
+            <canvas id="ticketStatusChart" height="100"></canvas>
+        </div>
+    </div>
+        <div class="col-md-4 ">
+            <div class="card shadow p-3 m-3">
+                <h5>Total Customers</h5>
+                <p class="h3">@Model.TotalUsers</p>
+            </div>
+            <div class="card shadow p-3 m-3">
+                <h5>Total Employees</h5>
+                <p class="h3">@Model.TotalEmployees</p>
+            </div>
+            <div class="card shadow p-3 m-3">
+                <h5>Total Feedbacks</h5>
+                <p class="h3">@Model.TotalFeedbacks</p>
+            </div>
+        </div>
+    </div>
+
+        <!-- Cards -->
+
+
+    <div class="row mt-4">
+
+        <div class="col-md-6 mb-3">
+            <h4>Overview Summary</h4>
+            <canvas id="overviewBarChart" height="100"></canvas>
+        </div>
+        <div class="col-md-6 mb-3">
+            <h4>Monthly Installations</h4>
+            <canvas id="installationChartMonthly" height="100"></canvas>
+        </div>
+
+    </div>
+</div>
+
+<script>
+    const polarCtx = document.getElementById('installationChart').getContext('2d');
+    const installationChart = new Chart(polarCtx, {
+        type: 'polarArea',
+        data: {
+            labels: ['Accepted', 'Pending', 'Rejected'],
+            datasets: [{
+                data: [
+    @Model.AcceptedInstallations,
+    @Model.PendingInstallations,
+    @Model.RejectedInstallations
+                ],
+                backgroundColor: ['#1cc88a', '#f6c23e', '#e74a3b']
+            }]
+        },
+        options: {
+            responsive: true,
+            plugins: {
+                legend: {
+                    position: 'bottom'
+                }
+            }
+        }
+    });
+</script>
+
+<script>
+    const pieCtx = document.getElementById('ticketStatusChart').getContext('2d');
+    const pieChart = new Chart(pieCtx, {
+        type: 'doughnut',
+        data: {
+            labels: ['Pending Tickets', 'Resolved Tickets'],
+            datasets: [{
+                data: [@ViewBag.PendingTickets, @ViewBag.ResolvedTickets],
+                backgroundColor: ['#f6c23e', '#1cc88a'], // yellow and green
+                hoverOffset: 4
+            }]
+        },
+        options: {
+            responsive: true,
+            plugins: {
+                legend: {
+                    position: 'bottom'
+                }
+            }
+        }
+    });
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+       const ctx = document.getElementById('installationChartMonthly').getContext('2d');
+    const monthlyInstallChart = new Chart(ctx, {
+        type: 'line',
+        data: {
+            labels: @Html.Raw(Json.Serialize(Model.RevenueLabels)),
+            datasets: [{
+                label: 'Installations Count',
+                data: @Html.Raw(Json.Serialize(Model.RevenueData)),
+                borderColor: 'rgba(54, 162, 235, 1)',
+                backgroundColor: 'rgba(54, 162, 235, 0.2)',
+                fill: true,
+                tension: 0.3
+            }]
+        },
+        options: {
+            responsive: true,
+            scales: {
+                y: {
+                    beginAtZero: true,
+                    ticks: {
+                        stepSize: 1
+                    }
+                }
+            }
+        }
+    });
+
+</script>
+<script>
+    const barCtx = document.getElementById('overviewBarChart').getContext('2d');
+    const barChart = new Chart(barCtx, {
+        type: 'bar',
+        data: {
+            labels: ['Customers', 'Employees', 'Active Plans'],
+            datasets: [{
+                label: 'Count',
+                data: [
+    @Model.TotalUsers,
+    @Model.TotalEmployees,
+    @Model.ActivePlans,
+
+                ],
+                backgroundColor: [
+                    '#4e73df', '#1cc88a', '#36b9cc', '#f6c23e', '#e74a3b'
+                ],
+                borderWidth: 1
+            }]
+        },
+        options: {
+            responsive: true,
+            scales: {
+                y: {
+                    beginAtZero: true
+                }
+            }
+        }
+    });
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

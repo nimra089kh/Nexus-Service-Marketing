@@ -1,0 +1,92 @@
+﻿       @model NexusMarketingSystem.Models.EmployeeDashboardViewModel
+
+@{
+    ViewData["Title"] = "Employee Dashboard";
+    Layout = "~/Views/Shared/_EmployeeLayout.cshtml";
+}
+
+
+
+<div class="container mt-5">
+    <h2 class="text-center mb-4">Employee Dashboard</h2>
+
+    <div class="row text-center mb-4">
+        <div class="col-md-3">
+            <div class="card bg-info text-white">
+                <div class="card-body">
+                    <h5>Total Installations</h5>
+                    <h3>@Model.TotalInstallationRequests</h3>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card bg-success text-white">
+                <div class="card-body">
+                    <h5>Resolved Tickets</h5>
+                    <h3>@Model.ResolvedSupportTickets</h3>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card bg-warning text-dark">
+                <div class="card-body">
+                    <h5>Pending Tickets</h5>
+                    <h3>@Model.PendingSupportTickets</h3>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card bg-primary text-white">
+                <div class="card-body">
+                    <h5>Total Feedbacks</h5>
+                    <h3>@Model.TotalFeedbacks</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <h4 class="text-center">Monthly Statistics</h4>
+    <canvas id="dashboardChart" height="100"></canvas>
+</div>
+
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        const ctx = document.getElementById('dashboardChart').getContext('2d');
+
+        const chart = new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: @Html.Raw(Json.Serialize(Model.ChartLabels)),
+                datasets: [
+                    {
+                        label: 'Installations',
+                        backgroundColor: 'rgba(54, 162, 235, 0.6)',
+                        data: @Html.Raw(Json.Serialize(Model.InstallationChartData))
+                    },
+                    {
+                        label: 'Support Tickets',
+                        backgroundColor: 'rgba(255, 206, 86, 0.6)',
+                        data: @Html.Raw(Json.Serialize(Model.SupportTicketChartData))
+                    },
+                    {
+                        label: 'Feedbacks',
+                        backgroundColor: 'rgba(75, 192, 192, 0.6)',
+                        data: @Html.Raw(Json.Serialize(Model.FeedbackChartData))
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        ticks: {
+                            stepSize: 1
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+}

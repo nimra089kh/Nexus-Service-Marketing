@@ -1,0 +1,72 @@
+﻿@model List<SupportTicket>
+
+@{
+    ViewData["Title"] = "Support Tickets";
+    Layout = "~/Views/Shared/_EmployeeLayout.cshtml";
+}
+
+<div class="container my-5">
+    <h2>Support Tickets</h2>
+    <table class="table table-bordered mt-3">
+        <thead class="table-secondary">
+            <tr>
+                <th>ID</th>
+                <th>Customer</th>
+                <th>Subject</th>
+                <th>Description</th>
+                <th>Employee Status</th>
+                <th>Employee Response</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var ticket in Model)
+            {
+                <tr>
+                    <td>@ticket.Id</td>
+                    <td>@ticket.Customer?.FirstName</td>
+                    <td>@ticket.Subject</td>
+                    <td>@ticket.Description</td>
+                    <td>
+                     @{
+                                var empStatus = ticket.EmployeeStatus ?? "Pending";
+                                var badgeClass = empStatus == "Resolved" ? "bg-success" :
+                                empStatus == "Pending" ? "bg-warning text-dark" :
+                                "bg-secondary";
+                            }
+
+                        <span class="badge @badgeClass">
+                                @empStatus
+                        </span>
+                    </td>
+
+                   
+                    <td>
+                        @if (string.IsNullOrEmpty(ticket.EmployeeResponse))
+                        {
+                            <span class="text-muted">No Response</span>
+                        }
+                        else
+                        {
+                            <div>@ticket.EmployeeResponse</div>
+                        }
+                    </td>
+                    <td>
+                        @if (string.IsNullOrEmpty(ticket.EmployeeResponse))
+                        {
+                            <form asp-action="EmployeeRespondToTicket" method="post" class="d-flex flex-column gap-1">
+                                <input type="hidden" name="id" value="@ticket.Id" />
+                                <textarea name="response" class="form-control" placeholder="Employee Response" required></textarea>
+                                <button type="submit" class="btn btn-sm btn-primary mt-1">Submit</button>
+                            </form>
+                        }
+                        else
+                        {
+                            <span class="text-success">Responded</span>
+                        }
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

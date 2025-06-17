@@ -1,0 +1,31 @@
+﻿@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ViewData["Title"] = "Corporate Support";
+}
+
+@section Servicestabs {
+
+    @await Html.PartialAsync("_Servicestabs")
+
+}
+<div class="container my-5">
+    <h2 class="fancy-heading mb-4">Corporate Support </h2>
+
+
+    <p>Our Corporate Support services are designed to help businesses maintain smooth operations by offering dedicated support. From troubleshooting and tech support to customer service management, we are here to support your business's needs.</p>
+
+    <ul>
+        <li><strong>24/7 Support:</strong> Dedicated customer service and tech support for businesses, ensuring minimal downtime.</li>
+        <li><strong>Managed Services:</strong> Outsource your IT needs to our team of experts for day-to-day management of your infrastructure.</li>
+        <li><strong>Business Continuity:</strong> Ensure that your business can continue to operate even in times of crisis or disaster with our continuity planning services.</li>
+        <li><strong>System Monitoring:</strong> Continuous monitoring of your IT systems to identify potential issues before they disrupt business operations.</li>
+        <li><strong>On-Site Support:</strong> We offer on-site assistance for businesses, including installations, maintenance, and repairs.</li>
+    </ul>
+
+
+<div class="cta text-center">
+    <h3>Get in Touch for Customized Solutions</h3>
+    <p>If you're interested in learning more about our business solutions, contact us today for a personalized consultation.</p>
+    <a href="#contact-form" class="btn buttons"><span>Contact Us</span></a>
+</div>
+</div>
