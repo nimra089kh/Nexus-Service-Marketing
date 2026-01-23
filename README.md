@@ -8,7 +8,7 @@ This project is designed to book internet services and packages, showcasing its 
 ##  Project Overview
 
 This website is ideal for small businesses or startups that want an online presence to promote their services.  
-It follows proper **MVC architecture** and focuses on clean UI, structured backend, and scalability.
+It follows proper **MVC architecture** and focuses on clean UI, structured backend, and scalability.It provides ADMIN , USER and EMPLPOYEE its personal dashobaord where they can manage there details and information
 
 ---
 
